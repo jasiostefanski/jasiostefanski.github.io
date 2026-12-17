@@ -229,17 +229,5 @@ html {
   cursor: pointer;
 }
 
-.water-overlay {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: transparent;
-  filter: url(#water);
-  mix-blend-mode: screen;
-  opacity: 0.18;
-  background-image: url('../img/pool_water-min.webp');
-  background-size: cover;
-  background-position: 50% 100%;
-}
 
 /*# sourceMappingURL=main.css.map */
